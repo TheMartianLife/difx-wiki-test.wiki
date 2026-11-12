@@ -3,8 +3,6 @@
 * [Change Log](/change-log)
 * [Known Issues](/known-issues)
 
-***
-
 # Usage
 
 * [Installation](/usage/installation)
@@ -21,8 +19,6 @@
 ## Topics
 
 * TODO
-
-***
 
 # Development
 
@@ -58,8 +54,6 @@
 
 * TODO
 
-***
-
 # Community
 
 * [Users List](/community/users-list)
@@ -86,16 +80,12 @@
 * [2025]()
 * [2026 Perth](/community/meetings/2026-perth)
 
-***
-
 # Archived
 
 * [How to Use Subversion](archived/how-to-use-subversion)
 * [Old Verification Methods](archived/old-verification-methods)
 * [The DiFX Calculator](archived/the-difx-calculator)
 * [Whiteboard Layout Diagrams](archived/whiteboard-layout-diagrams)
-
-***
 
 # External Links
 
