@@ -18,7 +18,7 @@ let us know.
 
 #### DIFX runs giving very little output
 
-#### DIFX runs and just gives a crpytic error message
+#### DIFX runs and just gives a cryptic error message
 
 Probably DIFX is configured to send all log messages via muticast
 broadcast but you do not have any program running to capture the

@@ -1,3 +1,7 @@
+Welcome to the DiFX software correlator wiki!
+
+TODO: how to use the wiki
+
 ## Important Links
 
 * [[News]] - The latest releases of DiFX, important notes, etc.
@@ -14,7 +18,7 @@
 * [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code from 10th September 2008 (tarball.tgz))](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
 
-## User Information
+## Usage
 
 ### By Application
 
@@ -29,25 +33,25 @@
 * [[Mark6 Support|topics/mark6-support]]
 * [[Mark5 Modules|topics/mark5-modules]]
 
-## Developer Information
+## Development
 
 * [[Contribution|development/contribution]] - How to contribute using git-flow
 * [[Testing Datasets|Testing/Datasets]] - Example datasets and scripts to test and benchmark your installation of DiFX
 * [[Results|development/testing/benchmark-results]] - Posted benchmarking and verification results for comparison purposes
 
-### Modules
+### Programs in DiFX
 
-| Module Name | Purpose |
+| Program Name | Purpose |
 |:--|:--|
-| [[polconvert\|Programs/polconvert]] | |
-| [[vdifio\|Programs/vdifio]] | |
-| [[vlbi-fake\|Programs/vlbi-fake]] | |
+| [polconvert](Programs/polconvert) | |
+| [vdifio](Programs/vdifio) | |
+| [vlbi-fake](Programs/vlbi-fake) | |
 
 ### Code Quality
 
-* [[static-analysis|code-quality/static-analysis]]: Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
-* [[code-review|code-quality/code-review]]: Claude Review for the dev branch
+* [[static-analysis|code-quality/static-analysis]] - Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
+* [[code-review|code-quality/code-review]] - Claude Review for the dev branch
 
 ## Archived Pages
 
-* [[subversion|archived/subversion]]
+* [[How to use subversion|archived/how-to-use-subversion]]
