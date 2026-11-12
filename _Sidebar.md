@@ -5,9 +5,9 @@
 
 # Usage
 
-* [Installation](usage-installation)
-* [FAQs](usage-faqs)
-* [Troubleshooting](usage-troubleshooting)
+* [Installation](installation)
+* [FAQs](faqs)
+* [Troubleshooting](troubleshooting)
 
 ## Dependencies
 
