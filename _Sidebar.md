@@ -4,6 +4,7 @@
 * [News](news)
 * [Change Log](change-log)
 * [Known Issues](known-issues)
+* [How to Use This Wiki](how-to-use-this-wiki)
 
 # Usage
 
