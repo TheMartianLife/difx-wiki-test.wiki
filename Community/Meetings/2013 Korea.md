@@ -93,7 +93,6 @@ check whether you need a VISA at
 you need an invitation letter for your VISA, please request Jongsoo Kim
 through email, [jskim@kasi.re.kr](jskim@kasi.re.kr).
 
-
 # Schedule
 
 The followings are a draft of our program. According to requests of
