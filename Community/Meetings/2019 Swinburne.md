@@ -6,7 +6,7 @@
 
 ## Link to the to-do list
 
-[To-Do and Wish List](2019-todo-list)
+[To-Do and Wish List](difx-todo-list-2019)
 
 ### Presentations
 

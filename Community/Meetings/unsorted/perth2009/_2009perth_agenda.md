@@ -37,7 +37,7 @@ Bignall.
 | 9:30                     | Brief Updates from User Sites                                                                                      | Bonn, NRAO, Curtin, USNO, Shanghai, Bologna, Sardinia, ATNF |
 | 10:00                    | ![Suggestions for new features](difx_features_perth.pptx)                                                          | All - led by Chris Phillips                                 |
 | 11:00                    | Coffee                                                                                                             |                                                             |
-| 11:30                    | [Revision of to-do list](https://github.com/difx/difx/wiki/media/difx-todolist-2008)                                                                 | All                                                         |
+| 11:30                    | [Revision of to-do list](https://github.com/difx/difx/wiki/media/difx-todo-list-2008)                                                                 | All                                                         |
 | 12:30                    | Topics from the [suggestion box](suggestionbox)                                                                    | All                                                         |
 | 13:00                    | Lunch                                                                                                              |                                                             |
 | 14:00                    | Topics from the [suggestion box](suggestionbox)                                                                    | All                                                         |

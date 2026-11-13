@@ -1,44 +1,24 @@
-For next release:
+## Other TODOs
 
 - [ ] Docker support for various distributions
 - [ ] IPP path solution
 - [ ] GPU support
 - [ ] Test datasets
 
-[Todo list](difx-todolist-2023) from 15th DiFX meeting in NRAO, Sep 2023
+## Meeting Lists
 
-[Todo list](difx-todolist-2019) from 13th DiFX meeting in Swinburne, Nov
-2019 (this is yet to be moved across and curated into 2023)
-
-## Old lists
-
-[Old list](difx-todolist-2018) from 12th DiFX meeting in Wetzell, Sep
-2018
-
-[Old list](difx-todolist-2017) from 11th DIFX meeting in Bologna, Oct
-2017
-
-[Old list](difx-todolist-2016) from 10th DIFX meeting in Shanghai, Nov
-2016
-
-Old list from 9th DIFX meeting in Hobart, Nov 2015 (wasn't saved)
-
-[Old list](difx-todolist-2014) from 8th DIFX meeting in Bologna, Nov
-2014
-
-[Old list](difx-todolist-2013) from 7th DIFX meeting in Korea, Oct 2013
-
-[Old list](difx-todolist-2012) from 6th DIFX meeting in ATNF, Oct 2012
-
-[Old list](difx-todolist-2011) from 5th DIFX meeting in Haystack, Oct
-2011
-
-[Old list](difx-todolist-2010) from 4th DiFX meeting in Socorro, Oct
-2010
-
-[Old list](difx-todolist-2009) from 3rd DiFX meeting in Perth, Sep 2009
-
-[Old list](difx-todolist-2008) from 2nd DiFX meeting in Bonn, Sep 2008
-
-![Old list](difx-todolist-bonn.xls) (from 1st DiFX meeting in Bonn,
-13&14 Sep 2007)
+| Year | Link |
+|:-----|:-----|
+| 2023 | [[difx-todo-list-2023]] |
+| 2019 | [[difx-todo-list-2019]] |
+| 2018 | [[difx-todo-list-2018]] |
+| 2017 | [[difx-todo-list-2017]] |
+| 2016 | [[difx-todo-list-2016]] |
+| 2014 | [[difx-todo-list-2014]] |
+| 2013 | [[difx-todo-list-2013]] |
+| 2012 | [[difx-todo-list-2012]] |
+| 2011 | [[difx-todo-list-2011]] |
+| 2010 | [[difx-todo-list-2010]] |
+| 2009 | [[difx-todo-list-2009]] |
+| 2008 | [[difx-todo-list-2008]] |
+| 2007 | [DiFX TODO List 2007](difx-todolist-bonn.xls) |

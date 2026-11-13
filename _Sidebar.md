@@ -32,10 +32,8 @@
 
 * [Contribution](contribution)
 * [Release Process](release-process)
-
-## TODOs
-
-* TODO
+* [TODOs > Index](todos)
+* [Tips and Tricks](tips-and-tricks)
 
 ## Code Quality
 
