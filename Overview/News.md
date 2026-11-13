@@ -49,7 +49,7 @@
 2010 Jan 20 DiFX 1.5.2 released (master_tags)
 
 2009 Oct 30 DiFX2.0 reached a new stable point. See the new "[DiFX2.0
-explained](DiFX2.0doco)" page for details
+explained](DiFX2.0doco)" page for details <!-- TODO check if this exists anymore -->
 
 2009 Sep 09 DiFX 1.5.1 released (master_tags)
 

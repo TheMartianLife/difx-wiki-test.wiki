@@ -60,7 +60,7 @@ As needed, you can adjust the mapping of
 ### Memos
 
 - Visibility Amplitude Scaling: A Comparison of DiFX to the Mark4
-  Hardware Correlator [visibility_amplitude_scaling](https://github.com/difx/difx/wiki/media/visibility_amplitude_scaling.pdf)
+  Hardware Correlator [visibility_amplitude_scaling](https://github.com/difx/difx/wiki/media/visibility_amplitude_scaling.pdf) <!-- TODO link to amplitude scaling page?? -->
 - Multitone Phase-cal Mode in Fourfit [multitone phasecal](https://github.com/difx/difx/wiki/media/multitone_phasecal.pdf)
-- MultibandDelay Correlator Comparsion (DiFX - Mark4)
+- MultibandDelay Correlator Comparison (DiFX - Mark4)
   [mbd correlator comparison](https://github.com/difx/difx/wiki/media/mbd_correlator_comparisons.pdf)

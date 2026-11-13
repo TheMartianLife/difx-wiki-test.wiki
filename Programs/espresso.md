@@ -6,7 +6,7 @@ correlation process, and providing simple archiving of the outputs. It
 is designed for correlation from standard linux disks (not direct from
 Mark5s or eVLBI). Espresso also provides a number of auxiliary scripts
 which may come in handy during correlation. A typical espresso session,
-as it is used at ATNF, is available [here](/correlator/espresso).
+as it is used at ATNF, is available [here](espresso).
 
 All the scripts will give help if invoked with the `-h` switch.
 
@@ -65,7 +65,7 @@ output of `disk_report.py`. It takes 2 arguments: the experiment for
 which you want a data summary (`<expname>`), and the file where you
 saved the output of `disk_report`. It will write a summary of the
 baseband data locations for each telescope in a file
-`<expname>.datafiles` ([example](/correlator/lbafilecheck)).
+`<expname>.datafiles` ([example](/correlator/lbafilecheck)). <!-- TODO check if this exists -->
 
 ### lbafilecheck.py
 
@@ -76,14 +76,14 @@ this script will do a parallel search of the baseband data locations in
 These are written as a series of .filelist files (one per telescope).
 (Advanced users might wish to note that it is possible to restrict the
 files that are selected by use of the pattern match specified at the top
-of the file, as [described here](/correlator/lbafilecheck).)
+of the file, as [described here](/correlator/lbafilecheck).) <!-- TODO check if this exists -->
 
 In addition it creates a machines, threads and run file for MPI. The
 generic run file written by default will work in many cases, but if you
 need a bespoke mpi command (e.g. if you use SLURM, SGE or PBS to launch
 jobs), then there is a [mechanism for providing your own prototype run
 file](run_prototype) which `lbafilecheck/espresso` will modify with the
-appropriate job name.
+appropriate job name. <!-- TODO check if this exists -->
 
 ### espresso.py
 
@@ -136,9 +136,7 @@ dropping the -a switch), e.g.:
 
 would run the first 2 jobs created by: `vex2difx v389b.v2d`
 
-You may also use a [python regular
-expression](http://docs.python.org/howto/regex.html#regex-howto) to
-match the part of the job name after the '\_', e.g.
+You may also use a [python regular expression](http://docs.python.org/howto/regex.html#regex-howto) to match the part of the job name after the '\_', e.g.
 
     espresso.py 'v278b_1[1-3]'
 

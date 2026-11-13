@@ -25,7 +25,7 @@ Currently `mpifxcorr` can be compiled against either SDK8 or SDK9
 series. There are reports (from RJC: specific failure is on kernel
 2.6.26 and SDK 9.0) that Linux Kernel versions greater than 2.6.18
 interact badly with the StreamStor/Jungo driver, resulting in garbage
-data returned for read sizes greater than 8 MB.
+data returned for read sizes greater than 8 MB. <!-- TODO check if this mixing architectures page exists -->
 
 ### 2. Installation of Conduant's streamstor Software Development Kit (SDK)
 
