@@ -102,8 +102,7 @@ matches that of the installed module (implying that no new scans have
 been added and that all existing scans are unchanged) then the directory
 file is not updated.
 
-Modules containing the new directory format [Mark5 Memo
-46](http://www.haystack.mit.edu/tech/vlbi/mark5/mark5_memos/046.pdf) can
+Modules containing the new directory format [Mark5 Memo 46](http://www.haystack.mit.edu/tech/vlbi/mark5/mark5_memos/046.pdf) can
 take advantage of a mode where decoding of each scan is not required.
 The `--fast` (or `-F`) option tells `mk5dir` to take format and timing
 data straight from the on-module directory with a large decrease in time

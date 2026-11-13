@@ -3,18 +3,15 @@
 For pulsar binning you will need an ephemeris in the form of a tempo1
 polyco file.
 
-A lot of good information is available in [VLBA sensitivity upgrade memo
-32](https://science.nrao.edu/facilities/vlba/publications/memos/sensitivity-upgrade/sensimemo32.pdf)
+A lot of good information is available in [VLBA sensitivity upgrade memo 32](https://science.nrao.edu/facilities/vlba/publications/memos/sensitivity-upgrade/sensimemo32.pdf)
 on pulsar observing in DiFX. Also, the DiFX users's guide (located in
 doc/userguide/trunk/ of your svn checkout) has lots of information:
 compile the pdf file with "make", then open in and skip down to section
 5, "DiFX and pulsars".
 
-[tempo1 polyco format
-description](http://tempo.sourceforge.net/ref_man_sections/tz-polyco.txt)
+[tempo1 polyco format description](http://tempo.sourceforge.net/ref_man_sections/tz-polyco.txt)
 
-[tempo2
-documentation](http://www.jb.man.ac.uk/~pulsar/Resources/tempo2_manual.pdf)
+[tempo2 documentation](http://www.jb.man.ac.uk/~pulsar/Resources/tempo2_manual.pdf)
 
 A typical command line to produce a tempo1 polyco using tempo2 and an
 old-style .par file

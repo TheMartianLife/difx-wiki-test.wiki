@@ -49,7 +49,7 @@ sample within the pcal buffer based on this. The pcal phase and
 amplitude is calculated for each tone for each subintegration. These
 results are then accumulated at the FXManager. An amplitude correction
 is applied and the results are written out at the same time as the
-visibilities.
+visibilities. <!-- TODO check if this page exists -->
 
 ##### File format
 
@@ -87,8 +87,7 @@ specified counting from DC (positive integers) or the band edge
 (negative integers). Different antennas and different baseband channels
 may link to different pcal setups.
 
-See [vex
-documentation](http://www.haystack.mit.edu/tech/vlbi/mark5/vex.html) for
+See [vex documentation](http://www.haystack.mit.edu/tech/vlbi/mark5/vex.html) for
 further information
 
 ##### DiFX
@@ -96,7 +95,7 @@ further information
 Phase cal extraction in mpifxcorr is controlled by the value of
 *phaseCalInt*, set according to the tone interval in the \$IF block in
 the vex file and overrideable in the antenna section of the v2d file
-(see [vex2difx](/difx/vex2difx)).
+(see [vex2difx](vex2difx)).
 
 - A positive integers is the interval in MHz between the extracted tones
   (e.g. 4 will extract 8004MHz 8008MHz etc.)
@@ -115,7 +114,7 @@ integration time for high time resolution experiments.
 
 vex2difx stores the tones to extract (as specified in the vex file) in
 the input file frequency table in the format described
-[here](pcalinput)). These are the only tones written out by difx2fits.
+[here](pcalinput)). These are the only tones written out by difx2fits. <!-- TODO check this filename hasn't updated -->
 
 ##### FITS-IDI
 
