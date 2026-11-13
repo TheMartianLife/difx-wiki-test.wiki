@@ -9,7 +9,7 @@
 # Usage
 
 * [Installation](installation)
-* [Sub-Programs...](overview)
+* [Sub-Programs...](difx-programs)
 * [FAQs](faqs)
 * [Troubleshooting](troubleshooting)
 * [Dependencies...](dependencies)
