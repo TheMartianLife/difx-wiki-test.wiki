@@ -64,7 +64,7 @@ complete list.
 
 This release is the first "consensus" release since the 2.5 series with
 support for all known DiFX users. Planning for this release was
-coordinated [here](difx281planning) .
+coordinated [here](difx-281-planning) .
 
 ## Major new features and bug fixes
 
@@ -111,7 +111,7 @@ complete list.
 - The DiFX 2.8 series may be last to support Mark5 units
 - For vex 1.5 files, every format, including VDIF, now requires
   appropriate `fanout_def` entries in the TRACKS table. See [this
-  page](fanoutdef) for details.
+  page](fanoutdef) for details. <!-- TODO check if this exists still, just in case -->
 
 ## DiFX 2.7.1 (Release Frozen 30 Jun 2022)
 

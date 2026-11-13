@@ -71,4 +71,4 @@ Plus use existing datasets:
 
 ## Out of date information
 
-[old verification page](difx/outofdate/oldverification)
+[old verification page](old-verification-methods)
