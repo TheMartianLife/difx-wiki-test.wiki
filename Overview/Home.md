@@ -1,6 +1,6 @@
-Welcome to the DiFX software correlator wiki!
+This wiki compiles information for users and developers of the DiFX software correlator. It can be used to keep up with changes in the software that might affect your instruments, find detailed information about how to achieve niche applications, instructions on how to contribute back to the software development, and more.
 
-TODO: how to use the wiki
+For more information about anything here, contact TODO
 
 ## Important Links
 
@@ -36,8 +36,13 @@ TODO: how to use the wiki
 ## Development
 
 * [[Contribution|contribution]] - How to contribute using git-flow
-* [[Testing Datasets|Testing/Datasets]] - Example datasets and scripts to test and benchmark your installation of DiFX
+* [[Testing Datasets|test-datasets]] - Example datasets and scripts to test and benchmark your installation of DiFX
 * [[Results|benchmark-results]] - Posted benchmarking and verification results for comparison purposes
+
+### Code Quality
+
+* [[static-analysis]] - Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
+* [[code-review]] - Claude Review for the dev branch
 
 ### Programs in DiFX
 
@@ -46,12 +51,3 @@ TODO: how to use the wiki
 | [polconvert](polconvert) | |
 | [vdifio](vdifio) | |
 | [vlbi-fake](vlbi-fake) | |
-
-### Code Quality
-
-* [[static-analysis|static-analysis]] - Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
-* [[code-review|code-review]] - Claude Review for the dev branch
-
-## Archived Pages
-
-* [[How to use subversion|how-to-use-subversion]]

@@ -9,41 +9,32 @@
 # Usage
 
 * [Installation](installation)
+* [Sub-Programs...](overview)
 * [FAQs](faqs)
 * [Troubleshooting](troubleshooting)
-
-## Dependencies
-
-* [Debian](debian)
-* [Fedora](fedora)
-* [macOS](macOS)
-* [Ubuntu](usage)
-
-## Programs
-
-* [Overview](overview)
-* TODO
+* [Dependencies...](dependencies)
 
 ## Topics
 
 * TODO
 
+# Community
+
+* [Meetings...](meetings-index)
+* [Users List](users-list)
+
 # Development
 
 * [Contribution](contribution)
 * [Release Process](release-process)
-* [TODOs > Index](todos)
+* [TODOs...](todos)
 * [Tips and Tricks](tips-and-tricks)
+* [Discussion](discussion-items)
 
 ## Code Quality
 
-### Static Analysis
-
-* TODO
-
-### Code Review
-
-* TODO
+* [Static Analysis...](static-analysis)
+* [Code Review...](code-review)
 
 ## Testing
 
@@ -56,22 +47,6 @@
 * [Test Datasets](test-datasets)
 * [Benchmark Results](benchmark-results)
 
-## Discussion
-
-* TODO
-
-# Community
-
-* [Users List](users-list)
-* [Meetings > Index](meetings-index)
-
-# Archived
-
-* [How to Use Subversion](how-to-use-subversion)
-* [Old Verification Methods](old-verification-methods)
-* [The DiFX Calculator](the-difx-calculator)
-* [Whiteboard Layout Diagrams](whiteboard-layout-diagrams)
-
 # External Links
 
 * [Reference Manual](https://github.com/difx/difx/wiki/media/difxuserguide.pdf)
@@ -80,3 +55,4 @@
 * [Developers' Mailing List](https://listmgr.nrao.edu/mailman/listinfo/difx-developers)
 * [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
+* [Archived Wiki Pages](archived-pages)

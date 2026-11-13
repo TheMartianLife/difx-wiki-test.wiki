@@ -18,4 +18,4 @@ Claude reviewed the DiFX libraries, mpifxcorr and the main applications for seri
 | [mark5access](Review-mark5access) | 4 of 4 | 32 | 32 |  |  |  |  |  |
 | [misc](Review-misc) | 1 of 1 | 3 | 3 |  |  |  |  |  |
 
-See also the [static-analysis results](Static-Analysis).
+See also the [static-analysis results](static-analysis).
