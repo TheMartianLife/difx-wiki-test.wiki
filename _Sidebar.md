@@ -14,7 +14,7 @@
 * [Troubleshooting](troubleshooting)
 * [Dependencies...](dependencies)
 
-## Topics
+## Guides
 
 * [Amplitude Scaling](amplitude-scaling)
 * [Complex Sampling in Vex](complex-sampling-in-vex)

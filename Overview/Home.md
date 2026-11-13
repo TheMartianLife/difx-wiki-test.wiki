@@ -1,6 +1,6 @@
 This wiki compiles information for users and developers of the DiFX software correlator. It can be used to keep up with changes in the software that might affect your instruments, find detailed information about how to achieve niche applications, instructions on how to contribute back to the software development, and more.
 
-For more information about anything here, contact TODO
+For more information about anything here, contact `[TODO decide on ownership and post here]`
 
 ## Important Links
 
@@ -17,6 +17,21 @@ For more information about anything here, contact TODO
 * [Developers' Mailing List Sign-Up](https://listmgr.nrao.edu/mailman/listinfo/difx-developers)
 * [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code from 10th September 2008 (tarball.tgz))](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
+
+### Core Programs in DiFX
+
+| Program Name | Purpose |
+|:--|:--|
+| [`mpifxcorr`]() | The software correlator itself |
+| [`vex2difx`]() | Makes `.input` and other files used by `mpifxcorr` from supplied `.vex` file |
+| [`difx2fits`]() | Takes the output of `mpifxcorr` and generate `.FITS` files |
+| [`difx2mark4`]() | Takes the output of `mpifxcorr` and generates Mark4 format files |
+| [`difx2profile`]() | Takes the output of `mpifxcorr` and averages data of all antennas over the entire time, in preparation of `profile2binconfig.py`. Related to pulsar processing |
+| [`difxcalc`]() | Takes `.calc` file made by `vex2difx` and calculates delay model (`.im`) file using built-in CALC 11 model |
+| [`calcif2`]() | Wrapper for `difxcalc` or `CalcServer`. Being phased out along with `CalcServer` in favor of `difxcalc` |
+| [`CalcServer`]() | A service that makes calls to the CALC program (Calc9) upon request by an RPC call, easiest started with `startCalcServer` |
+
+For a full list of sub-programs and utilities, see [/difx-programs](difx-programs).
 
 ## Specialised Usage
 
@@ -42,11 +57,3 @@ For more information about anything here, contact TODO
 
 * [[static-analysis]] - Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
 * [[code-review]] - Claude Review for the dev branch
-
-### Programs in DiFX
-
-| Program Name | Purpose |
-|:--|:--|
-| [polconvert](polconvert) | |
-| [vdifio](vdifio) | |
-| [vlbi-fake](vlbi-fake) | |
