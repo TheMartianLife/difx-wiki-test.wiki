@@ -16,7 +16,7 @@ but document the typical process used in releasing a new DiFX version.
 - Test your change in master_tags/DiFX-2.X/
 - Update the ChangeLog(s) and update package version requirements if
   needed
-- Update the wiki [changelog](changelog)
+- Update the wiki [changelog](change-log)
 - Email difx-developers and announce the intention to make a new minor
   release:
   - Request testing of the updated DiFX-2.X
@@ -27,7 +27,7 @@ but document the typical process used in releasing a new DiFX version.
   - update the setup.bash and setup.csh with the new DIFX_VERSION
     identifier
   - Compile test the new tag
-  - Update [news](news) and [installation](difx-installation) with the new
+  - Update [news](news) and [installation](installation) with the new
     version number
   - Update [difx2.0tonow](difx2.0tonow) with major changes
   - email difx-users and announce the new release

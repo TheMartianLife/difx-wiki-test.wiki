@@ -1,4 +1,4 @@
-* [Debian](dependencies-debian)
-* [Fedora](dependencies-fedora)
-* [macOS](dependencies-macos)
-* [Ubuntu](dependencies-ubuntu)
+* [Debian](debian-dependencies)
+* [Fedora](fedora-dependencies)
+* [macOS](macos-dependencies)
+* [Ubuntu](ubuntu-dependencies)

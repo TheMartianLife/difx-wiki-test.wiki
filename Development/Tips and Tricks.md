@@ -1,3 +1,10 @@
+**Table of Contents**
+
+* [Compile and load ATLOD](#compile-and-load-atlod)
+* [Add svn properties to source files](#add-svn-properties-to-source-files)
+* [Get IPP version 7 to play nice with mpifxcorr](#get-ipp-version-7-to-play-nice-with-mpifxcorr)
+* [Simulate running with infinitely fast datasource](#simulate-running-with-infinitely-fast-datasource)
+
 ## Compile and load ATLOD
 
 **`ATLOD should be included with all versions of AIPS now`**
