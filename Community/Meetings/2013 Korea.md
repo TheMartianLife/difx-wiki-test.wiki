@@ -11,8 +11,7 @@ You might also consider to take part in the workshop entitled "The 2nd
 International VLBI Technology", <http://ivtw2013.wikidot.com/> which
 will be held in Jeju island during 10-13, October.
 
-<img src="/difx/meetings/difx_2013.jpg" class="align-center"
-width="1024" />
+![Group Photo](./media/2013_korea_groupphoto.jpg)
 
 # Registration
 

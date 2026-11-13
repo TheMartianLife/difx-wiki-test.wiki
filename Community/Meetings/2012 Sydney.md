@@ -7,8 +7,7 @@ in a [series of meetings](/difx/meetings) of users and developers of the
 meeting, please contact Chris Phillips
 ([Chris.Phillips@csiro.au](Chris.Phillips@csiro.au)).
 
-<img src="/difx/meetings/difx_2012_large.jpg" class="align-center"
-width="1024" />
+![Group Photo](./media/2012_sydney_groupphoto.jpg)
 
 # Registration
 

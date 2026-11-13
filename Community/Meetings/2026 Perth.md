@@ -4,6 +4,10 @@ The 17th DiFX Users and Developers meeting was held on 9th - 13th November 2026 
 
 The host was CSIRO, who supported the event at their Kensington site. A smaller number of attendees joined via Zoom for various parts.
 
+## Attendees
+
+![Group Photo](./media/2026_perth_groupphoto.jpg)
+
 ## Presentations
 
 |**Session**|**Presenter(s)**|**Slides**|
