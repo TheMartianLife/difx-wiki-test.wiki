@@ -11,12 +11,12 @@ exist to install these manually if required.
 
 ##### Core DiFX Programs
 
-- `mpifxcorr` : The software correlator itself
-- `vex2difx` : Makes `.input` and other files used by `mpifxcorr` from
+- [`mpifxcorr`](mpifxcorr) : The software correlator itself
+- [`vex2difx`](vex2difx) : Makes `.input` and other files used by `mpifxcorr` from
   supplied `.vex` file
-- `difx2fits` : Takes the output of `mpifxcorr` and generate `.FITS`
+- [`difx2fits`](difx2fits) : Takes the output of `mpifxcorr` and generate `.FITS`
   files
-- `difx2mark4` : Takes the output of `mpifxcorr` and generates Mark4
+- [`difx2mark4`](difx2mark4) : Takes the output of `mpifxcorr` and generates Mark4
   format files
 - `difx2profile` : Takes the output of `mpifxcorr` and averages data of
   all antennas over the entire time, in preparation of
@@ -48,7 +48,7 @@ exist to install these manually if required.
   NRAO's usage
 - `oms2v2d` : Makes skeleton `.v2d` file based on the `sched` `.oms`
   output file
-- `startdifx` : Command line utility to start `mpifxcorr`
+- [`startdifx`](startdifx) : Command line utility to start `mpifxcorr`
 - `stopdifx` : Command line utility to stop a single running instance of
   `mpifxcorr`
 - `vexpeek` : Program that reads a `.vex` file and prints the project
@@ -58,7 +58,7 @@ exist to install these manually if required.
 - `startcorr.pl` : Simple DiFX launcher, with eVLBI support
 - `difxwatch` : Monitors progess of running mpifxcorr. Kills job if no
   progess for longer than 300s.
-- `espresso`: a lightweight suite of programs designed for management of
+- [`espresso`](espresso): a lightweight suite of programs designed for management of
   file-based correlation.
 
 ##### DiFX File Validation
@@ -152,7 +152,7 @@ exist to install these manually if required.
 ##### Phasecal tools
 
 - `m5pcal` : Extracts pulse cals from a baseband data file
-- `plotpcal` : Versatile P-Cal tone plotting utility, with multiband
+- [`plotpcal`](plotpcal) : Versatile P-Cal tone plotting utility, with multiband
   delay estimation. This is more or less unmaintained and is being
   superceded by `plotpcal2`.
 - `plotpcal2` : Faster, more capabile version of `plotpcal`.
@@ -200,7 +200,7 @@ exist to install these manually if required.
 - `testdifxinput` : Prints a summary of a `.input` file based on the
   perspective of the difxio library
 - `testdifxmessagereceive` : Prints details of multicast DiFX messages
-- `vlbi_fake` : A program to benchmark the performance of sending data
+- [`vlbi_fake`](vlbi-fake) : A program to benchmark the performance of sending data
   around the network FIXME: document in user guide
 
 ##### Mark6 Operations
