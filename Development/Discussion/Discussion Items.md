@@ -9,4 +9,5 @@
 * [Plans for DiFX 2.9.0](plans-for-290)
 * [Python 3 Conversion](python-3-conversion)
 * [SVN-Github Synchronization](svn-github-synchronization)
+* [Usage of Submodule](usage-of-submodule)
 * [VDIF Challenges](vdif-challenges)
