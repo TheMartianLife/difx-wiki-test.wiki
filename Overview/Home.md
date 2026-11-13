@@ -18,20 +18,19 @@ For more information about anything here, contact TODO
 * [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code from 10th September 2008 (tarball.tgz))](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
 
-## Usage
+## Specialised Usage
 
-### By Application
-
+* [[Amplitude Scaling|amplitude-scaling]]
+* [[Complex Sampling in Vex|complex-sampling-in-vex]]
 * [[Geodesy|geodesy]]
-* [[Near-field/Spacecraft|spacecraft-observing]]
-* [[Pulsar Binning|pulsar-binning]]
-* [[PhaseCal Extraction|phase-cal-extraction]]
 * [[High Spectral Resolution|high-spectral-resolution]]
-
-### By Setup
-
-* [[Mark6 Support|mark6-support]]
+* [[Logging|logging]]
 * [[Mark5 Modules|mark5-modules]]
+* [[Mark6 Support|mark6-support]]
+* [[PhaseCal Extraction|phase-cal-extraction]]
+* [[Pulsar Binning|pulsar-binning]]
+* [[Near-Field/Spacecraft Observing|spacecraft-observing]]
+* [[Using PLPlot|using-plplot]]
 
 ## Development
 
