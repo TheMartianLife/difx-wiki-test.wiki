@@ -65,28 +65,7 @@
 # Community
 
 * [Users List](users-list)
-
-## Meetings
-
-* [Index](index)
-* [2008 Bonn](2008-bonn)
-* [2010 Socorro](2010-socorro)
-* [2011 Haystack](2011-haystack)
-* [2012 Sydney](2012-sydney)
-* [2013 Korea](2013-korea)
-* [2014]()
-* [2015 Hobart](2015-hobart)
-* [2016 Shanghai](2016-shanghai)
-* [2017 Bologna](2017-bologna)
-* [2018 Wettzell](2018-wettzell)
-* [2019 Swinburne](2019-swinburne)
-* [2020 Online](2020-online)
-* [2021]()
-* [2022]()
-* [2023]()
-* [2024 Vienna](2024-vienna)
-* [2025]()
-* [2026 Perth](2026-perth)
+* [Meetings > Index](meetings-index)
 
 # Archived
 

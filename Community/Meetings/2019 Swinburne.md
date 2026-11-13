@@ -2,12 +2,11 @@
 
 ## Group Photo
 
-<img src="difx_2019_participants.jpg" width="512"
-alt="difx_2019_participants.jpg" />
+![Group Photo](media/2019_swinburne_groupphoto.jpg)
 
 ## Link to the to-do list
 
-[To-Do and Wish List](/[[difx/difx-todolist-2019)
+[To-Do and Wish List](2019-todo-list)
 
 ### Presentations
 

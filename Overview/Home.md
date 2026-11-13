@@ -5,7 +5,7 @@ TODO: how to use the wiki
 ## Important Links
 
 * [[News]] - The latest releases of DiFX, important notes, etc.
-* [[Meetings]] - Attendance lists, action items, minutes, and more
+* [[Meetings|meetings-index]] - Attendance lists, action items, minutes, and more
 * [[FAQs]] - Answers to your DiFX questions
 * [[Change Log]] - A history of the changes made with each DiFX release (maintained since DiFX2.0)
 
