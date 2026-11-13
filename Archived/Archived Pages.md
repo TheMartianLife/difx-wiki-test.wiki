@@ -1,3 +1,4 @@
+* [DiFX 1.5 File Formats](difx-15-file-formats)
 * [How to Use Subversion](how-to-use-subversion)
 * [Old Verification Methods](old-verification-methods)
 * [The DiFX Calculator](the-difx-calculator)

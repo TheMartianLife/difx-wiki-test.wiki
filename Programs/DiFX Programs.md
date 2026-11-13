@@ -55,7 +55,7 @@ exist to install these manually if required.
   name and list of stations and the time period each observed
 - `vlog` : Splits up a TSM style text log file into `pcal`, `weather`,
   `tsys` and `flags` files; mainly for VLBA operations
-- `startcorr.pl` : Simple DiFX launcher, with eVLBI support
+- [`startcorr.pl`](startcorrpl) : Simple DiFX launcher, with eVLBI support
 - `difxwatch` : Monitors progess of running mpifxcorr. Kills job if no
   progess for longer than 300s.
 - [`espresso`](espresso): a lightweight suite of programs designed for management of
@@ -285,7 +285,7 @@ exist to install these manually if required.
 
 ##### Libraries for developers
 
-- Python module `difxdb` : ...
+- Python module [`difxdb`](difxdb) : ...
 - Python module `difxfile` : ...
 - Python module `difxutil` : ...
 - Python module `mark5access` : ...
