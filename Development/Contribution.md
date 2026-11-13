@@ -107,7 +107,7 @@ $ git push origin dev
 $ git branch --delete hotfix-x.x.x.y
 ```
 
-You can find a detailed example from here [[Double‐check-Hotfix-example]].
+You can find a detailed example from here [[hotfix-example]].
 
 
 ## Create a PR using command line

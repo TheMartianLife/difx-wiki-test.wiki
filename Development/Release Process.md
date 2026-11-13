@@ -29,7 +29,7 @@ but document the typical process used in releasing a new DiFX version.
   - Compile test the new tag
   - Update [news](news) and [installation](installation) with the new
     version number
-  - Update [difx2.0tonow](difx2.0tonow) with major changes
+  - Update [difx-2.0-to-now list](difx-2.0-to-now) with major changes
   - email difx-users and announce the new release
   - update the versions section of the userguide
     (*doc/userguide/trunk/difx_versions.tex*)
@@ -40,9 +40,7 @@ but document the typical process used in releasing a new DiFX version.
     release is due, somebody should email the DiFX Developers email
     list, encouraging a quick wrap-up of current developments for the
     upcoming release.
-2.  A countdown page [like this](d201countdown) may be created at this
-    time to track remaining work to be done and start building release
-    notes.
+2.  A countdown page may be created at this time to track remaining work to be done and start building release notes.
 3.  A second email indicating feature completeness and transition to bug
     fix only state is sent out when the countdown list contains only
     testing and documentation items.

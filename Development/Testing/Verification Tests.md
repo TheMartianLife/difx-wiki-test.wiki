@@ -1,10 +1,10 @@
 ## Correlator comparisons
 
-[DiFX-SFXC Comparison](difxvssfxc)
+[DiFX-SFXC Comparison](sfxc-benchmarking)
 
 ## Release verification tests
 
-[DiFX-2.8.2 Verification Page](difx2.8.2verification)
+[DiFX 2.8.2 Verification Page](difx2.8.2verification) <!-- TODO check if this page exists -->
 
 ## List of verification attributes
 

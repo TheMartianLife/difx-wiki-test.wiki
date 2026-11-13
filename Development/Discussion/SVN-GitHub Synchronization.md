@@ -15,7 +15,7 @@ You can also check some files using the Filter function as following:
 
 
 
-All of these can also be done using the following command after you clone the difx repo , details in [[/contribution]] :
+All of these can also be done using the following command after you clone the difx repo , details in [[contribution]] :
 
 ```bash
 $ git show 5db38bf2f

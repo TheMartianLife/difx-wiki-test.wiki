@@ -87,4 +87,4 @@ Caveats and other information
 - Please file bug reports and feature requests through the ATNF trac
   system
 - High level wish list items for future DiFX releases should be added to
-  the [DiFX2.0.2 wish list](d202wishes)
+  the [DiFX 2.0.2 wishlist](difx-202-wishlist)

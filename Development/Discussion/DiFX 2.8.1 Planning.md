@@ -75,5 +75,4 @@ complete list.
 - Outputbands support can only work on one frequency setup at a time.
 - The DiFX 2.8 series may be last to support Mark5 units
 - For vex 1.5 files, every format, including VDIF, now requires
-  appropriate `fanout_def` entries in the TRACKS table. See [this
-  page](fanoutdef) for details.
+  appropriate `fanout_def` entries in the TRACKS table. See [this page](fanoutdef) for details.
