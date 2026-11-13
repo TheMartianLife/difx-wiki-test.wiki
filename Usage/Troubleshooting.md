@@ -2,12 +2,12 @@
 
 **Table of Contents**
 
-* [IPP complains during compiling](ipp-complains-during-compiling)
-* [DIFX runs and just gives a cryptic error message](difx-runs-and-just-gives-a-cryptic-error-message)
-* [Shared library problems](shared-library-problems)
-* [Python programs die due to Non-ASCII characters](python-programs-die-due-to-non-ascii-characters)
-* [RPC service unavailable](rpc-service-unavailable)
-* [vex2difx vex.yy.c: No such file or directory](vex2difx-vexyyc-no-such-file-or-directory)
+* [IPP complains during compiling](#ipp-complains-during-compiling)
+* [DIFX runs and just gives a cryptic error message](#difx-runs-and-just-gives-a-cryptic-error-message)
+* [Shared library problems](#shared-library-problems)
+* [Python programs die due to Non-ASCII characters](#python-programs-die-due-to-non-ascii-characters)
+* [RPC service unavailable](#rpc-service-unavailable)
+* [vex2difx vex.yy.c: No such file or directory](#vex2difx-vexyyc-no-such-file-or-directory)
 
 ## IPP complains during compiling
 
