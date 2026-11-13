@@ -1,6 +1,6 @@
 This wiki compiles information for users and developers of the DiFX software correlator. It can be used to keep up with changes in the software that might affect your instruments, find detailed information about how to achieve niche applications, instructions on how to contribute back to the software development, and more.
 
-For more information about anything here, contact `[TODO decide on ownership and post here]`
+If anything is weird about this wiki, [email Mars](mailto:m.buttfield-addison@utas.edu.au) and let her know.
 
 ## Important Links
 

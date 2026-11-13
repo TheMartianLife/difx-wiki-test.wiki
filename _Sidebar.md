@@ -36,6 +36,7 @@
 # Development
 
 * [Contribution](contribution)
+* [Testing...](testing)
 * [Release Process](release-process)
 * [TODOs...](todos)
 * [Tips and Tricks](tips-and-tricks)
@@ -45,17 +46,6 @@
 
 * [Static Analysis...](static-analysis)
 * [Code Review...](code-review)
-
-## Testing
-
-* [Benchmark Tests](benchmark-tests)
-* [Verification Tests](verification-tests)
-* [Cross-Platform Tests](cross-platform-tests)
-* [BD148A Tests](bd148a-tests)
-* [FxKernel Benchmarking](fxkernel-benchmarking)
-* [SFXC Benchmarking](sfxjc-benchmarking)
-* [Test Datasets](test-datasets)
-* [Benchmark Results](benchmark-results)
 
 # External Links
 

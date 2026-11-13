@@ -10,9 +10,7 @@ In the git flow workflow, there are five different branch types:
 4. release : preparing new production releases. Typically, the work being performed on release branches concerns finishing touches and minor bugs specific to releasing new code, with code that should be addressed separately from the main develop branch. And remember large new features is strictly prohibited.
 5. hotfix : used to quickly address necessary changes in your **main** branch. The base of the hotfix branch should be your main branch and should be merged back into both the **main** and **dev** branches. Merging the changes from your hotfix branch back into the develop branch is critical to ensure the fix persists the next time the main branch is released.
 
-
-
-## feature branch
+## Feature Branch
 
 The feature branch off from `dev` , must merge back into `dev`. 
 
@@ -34,9 +32,7 @@ $ git branch --delete feature-xxx
 $ git push origin dev
 ```
 
-
-
-## release branch
+## Release Branch
 
 The release branch off from `dev` , must merge back into `dev` and `main`.
 
@@ -72,9 +68,7 @@ $ git push origin dev
 $ git branch --delete release-x.x.x
 ```
 
-
-
-## hotfix branch
+## Hotfix Branch
 
 The hot fix branch off from `main` , must merge back into `dev` and `main`.
 
