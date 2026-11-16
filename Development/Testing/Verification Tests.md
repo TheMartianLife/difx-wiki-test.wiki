@@ -4,7 +4,7 @@
 
 ## Release verification tests
 
-[DiFX 2.8.2 Verification Page](difx2.8.2verification) <!-- TODO check if this page exists -->
+[DiFX 2.8.2 Verification Page](difx2.8.2verification) <!-- TODO check if this page exists - I really don't think it does ?? -->
 
 ## List of verification attributes
 
